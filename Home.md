@@ -7,3 +7,7 @@ Das Setup aus React Native und Expo-Tools ermöglicht es, native iOS- und Androi
 
 * [React Native (en)](https://facebook.github.io/react-native/docs/getting-started)
 * [Expo (en)](https://docs.expo.io)
+
+## Inhaltsverzeichnis
+
+[1. Entwicklungsumgebung](https://github.com/ikuseiGmbH/smart-village-app-app/wiki/1.-Entwicklungsumgebung)
