@@ -1,0 +1,1 @@
+In diesem Wiki wird in verschiedenen Unterpunkten der Umgang mit dem Code für die **Mobile App** des **Smart Village App** Projekts erläutert.
