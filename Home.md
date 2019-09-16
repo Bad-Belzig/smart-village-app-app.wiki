@@ -21,3 +21,4 @@ Das Setup aus React Native und Expo-Tools ermöglicht es, native iOS- und Androi
   * [2.2 Authentifizierung zum Server](https://github.com/ikuseiGmbH/smart-village-app-app/wiki/2.-Main-Server#authentifizierung-zum-server)
   * [2.3 Inhalte](https://github.com/ikuseiGmbH/smart-village-app-app/wiki/2.-Main-Server#inhalte)
 * [3. Changelog](https://github.com/ikuseiGmbH/smart-village-app-app/blob/master/CHANGELOG.md)
+* [4. Readme](https://github.com/ikuseiGmbH/smart-village-app-app/wiki/4.-Readme)
