@@ -1,0 +1,1 @@
+Für das Einsehen von Änderungen und zum Nachvollziehen bisheriger Entwicklungsschritte kann jederzeit auf das [Changelog des Projekts](https://github.com/ikuseiGmbH/smart-village-app-app/blob/master/CHANGELOG.md) zugegriffen werden.
