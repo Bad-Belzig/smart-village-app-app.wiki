@@ -21,7 +21,8 @@ type ConstructionSite = {
 
 ## Beispiel
 
-``[  
+``
+[  
   {  
     "title": "Brückenarbeiten an der Weihnachts-Silvester-Brücke",  
     "startDate": "2020-12-28 12:00",  
@@ -45,4 +46,5 @@ type ConstructionSite = {
       "Geschwindigkeitsbeschränkung Kfz : 5 km/h"  
     ]  
   }  
-]``  
+]
+``  
