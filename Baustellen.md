@@ -1,6 +1,7 @@
 ## Schema
 
-``type ConstructionSite = {  
+```JSON
+type ConstructionSite = {  
   category?: string;  
   cause?: string;  
   description?: string;  
@@ -15,7 +16,8 @@
   restrictions?: string[];  
   startDate: string;  
   title: string;  
-};``  
+};
+```  
 
 ## Beispiel
 
