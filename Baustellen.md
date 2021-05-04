@@ -1,6 +1,6 @@
 ## Schema
 
-```JSON
+```
 type ConstructionSite = {  
   category?: string;  
   cause?: string;  
@@ -21,7 +21,7 @@ type ConstructionSite = {
 
 ## Beispiel
 
-``
+```JSON
 [  
   {  
     "title": "Brückenarbeiten an der Weihnachts-Silvester-Brücke",  
@@ -47,4 +47,4 @@ type ConstructionSite = {
     ]  
   }  
 ]
-``  
+```  
